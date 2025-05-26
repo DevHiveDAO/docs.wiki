@@ -9,8 +9,6 @@
 - [[PROJECT_PROPOSAL_TEMPLATE|Proposal Template]]
 - [[proposals/README|Proposal Submission Guide]]
 - [[CONTRIBUTING|How to Contribute]]
-- [[Example Proposal 1|proposals/forms-builder]]
-- [[Example Proposal 2|proposals/ci-cd-toolkit]]
 
 ## 🛠 Development
 - [[Smart Contracts]]
