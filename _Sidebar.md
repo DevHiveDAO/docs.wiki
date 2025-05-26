@@ -2,7 +2,6 @@
 
 ## 🏠 Overview
 - [[Home]]
-- [[README|Documentation Overview]]
 - [[WHITEPAPER|DevHive Whitepaper]]
 
 ## 📜 Proposals
