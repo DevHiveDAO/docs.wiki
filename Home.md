@@ -18,9 +18,9 @@ Welcome to the **DevHive Docs** repository — the home of all foundational docu
 
 | Section | Description |
 |---------|-------------|
-| [WHITEPAPER.md](./WHITEPAPER.md) | Core vision, governance, economics, and roadmap |
-| [CONTRIBUTING.md](./CONTRIBUTING.md) | How to contribute to DevHive and submit proposals |
-| [proposals/README.md](./proposals/README.md) | Community proposals and instructions to submit new ones |
+| [WHITEPAPER.md](https://github.com/DevHiveDAO/docs/wiki/DevHive-Whitepaper) | Core vision, governance, economics, and roadmap |
+| [CONTRIBUTING.md](https://github.com/DevHiveDAO/docs/wiki/How-to-Contribute) | How to contribute to DevHive and submit proposals |
+| [proposals/README.md](https://github.com/DevHiveDAO/docs/wiki/Proposal-Submission-Guide) | Community proposals and instructions to submit new ones |
 
 
 ---
