@@ -26,5 +26,5 @@
 
 ## 🔗 External Links
 - [Discord](https://discord.gg/devhive)
-- [DevHive GitHub](https://github.com/devhive-collective)
-- [Proposals Repository](https://github.com/devhive-collective/docs/tree/main/proposals)
+- [DevHive GitHub](https://github.com/DevHiveDAO)
+- [Proposals Repository](https://github.com/DevHiveDAO/docs/tree/main/proposals)
