@@ -18,7 +18,7 @@ Welcome to the **DevHive Docs** repository — the home of all foundational docu
 
 | Section | Description |
 |---------|-------------|
-| [WHITEPAPER.md](./WHITEPAPER.md.txt) | Core vision, governance, economics, and roadmap |
+| [WHITEPAPER.md](./WHITEPAPER.md) | Core vision, governance, economics, and roadmap |
 | [CONTRIBUTING.md](./CONTRIBUTING.md) | How to contribute to DevHive and submit proposals |
 | [proposals/README.md](./proposals/README.md) | Community proposals and instructions to submit new ones |
 
